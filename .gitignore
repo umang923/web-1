@@ -1,0 +1,108 @@
+###############################
+#  ASP.NET Project Git Ignore #
+#     Skybys Project Ready    #
+###############################
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.obj
+*.pdb
+*.ipch
+*.aps
+*.ncb
+*.ilk
+*.tmp
+*.log
+*.cache
+*.tlog
+*.lastbuildstate
+*.vspscc
+*_i.c
+*_p.c
+*_h.h
+*.tmp_proj
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+# Uncomment next line if you don't want to store packages folder
+# **/packages/*
+
+# Node modules (if using npm for frontend)
+node_modules/
+
+# Publish output
+publish/
+dist/
+out/
+*.Publish.xml
+
+# User-specific settings
+*.dbmdl
+*.dbproj.schemaview
+*.bak
+*.mdf
+*.ldf
+
+# Environment and secret files
+appsettings.Development.json
+appsettings.Local.json
+*.secret.json
+
+# IIS and web config backups
+_IISExpress/
+*.vspscc
+*.vssscc
+*.userprefs
+*.publishsettings
+*.pubxml
+*.pubxml.user
+Backup/
+*.bak
+
+# Temporary folders
+*.tmp
+*.swp
+*.swo
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+Log/
+*.trace
+
+# Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+
+# Windows image cache
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Others
+*.DS_Store
+*.stackdump
+
+###############################
+#   End of Skybys .gitignore  #
+###############################
